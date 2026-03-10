@@ -1,0 +1,74 @@
+/* Container */
+form {
+  width: 350px;
+  margin: 40px auto;
+  display: flex;
+  gap: 10px;
+}
+
+/* Input */
+form input {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+/* Add Button */
+form button {
+  padding: 8px 14px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+form button:hover {
+  background: #1d4ed8;
+}
+
+/* Error */
+.error {
+  color: red;
+  font-size: 12px;
+  margin-left: 10px;
+}
+
+/* Task List */
+ul {
+  width: 350px;
+  margin: auto;
+  padding: 0;
+}
+
+/* Task Item */
+li {
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  margin-top: 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+/* Buttons */
+li button {
+  margin-left: 6px;
+  padding: 4px 8px;
+  border: none;
+  cursor: pointer;
+  border-radius: 3px;
+}
+
+li button:first-of-type {
+  background: red;
+  color: white;
+}
+
+li button:last-of-type {
+  background: green;
+  color: white;
+}
